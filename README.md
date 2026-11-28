@@ -198,7 +198,7 @@ pacman -S mingw-w64-x86_64-SDL3 mingw-w64-x86_64-SDL3_image \
 
 ```bash
 git clone https://github.com/ialbaraai/VisualX-Engine.git
-cd VisualX-Engine/application
+cd VisualX-Engine/engine
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ./build/VisualXEngine
